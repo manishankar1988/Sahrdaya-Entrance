@@ -1,5 +1,5 @@
 import React from 'react'
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom'
+import { HashRouter as Router, Routes, Route, Link } from 'react-router-dom'
 import { ExamProvider } from './context/ExamContext'
 import StudentLogin from './pages/Student/Login'
 import StudentRegister from './pages/Student/Register'
